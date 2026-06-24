@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    color:black;
+}
+
+body{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: darkmagenta;
+    }
+
+.card{
+    display: block;
+    align-items: center;
+    justify-content: center;
+    background-image: url(Images/background.avif);
+    margin-top: 200px;
+    border: 2px solid;
+    border-radius: 15px;
+    width: 400px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    transition: 0.2s;
+    margin-top: 65px;
+}
+
+button:hover {
+    transform: scale(1.1);
+    }
+
+.timeCounter{
+        margin-top: 35px;
+        height:fit-content;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+}
+
+.buttons button {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        border: none;
+        cursor: pointer;
+        background:blueviolet;
+        align-items: center;
+        justify-content: center;
+        margin-left: 52px;
+}
